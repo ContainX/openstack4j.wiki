@@ -1,1 +1,3 @@
-Welcome to the openstack4j wiki!
+### Welcome to the OpenStack4j WIKI!
+
+This is a community project and WIKI pages are maintained by the author as well as the community. Feel free to add pages and update content to help others.
