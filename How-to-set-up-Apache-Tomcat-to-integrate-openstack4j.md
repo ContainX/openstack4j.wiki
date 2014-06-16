@@ -1,5 +1,3 @@
-# How to set up Apache Tomcat with openstack4j
-
 A very likely to be successful solution will be explained below, step-by-step. It will be explained in a **Non-Maven** way and using the **openstack-1.0.2-withdeps** release (as it contains all the dependencies needed); but I am sure it will also be useful for **Maven** users too, as the only thing they will have to do is to configure their project setup file correctly.
 
 ## Why am I experiencing issues?
