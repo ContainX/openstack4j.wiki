@@ -1,4 +1,4 @@
-**I'm having trouble using OpenStack4j in Tomcat?**
+### I'm having trouble using OpenStack4j in Tomcat?
 
-One of our users has resolved issues with Jersey and Tomcat and has provided detailed instructions in the original issue.  This has been validated by other users.  See [Issue #16](/gondor/openstack4j/issues/16)  
+Visit the **How to set up Apache Tomcat to integrate openstack4j** Wiki page [here](gondor/openstack4j/wiki/How-to-set-up-Apache-Tomcat-to-integrate-openstack4j).
 
